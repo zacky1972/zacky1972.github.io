@@ -17,6 +17,6 @@ ReductionBounds は、Erlang や Elixir などのBEAM言語のプログラムに
 
 [ReductionBoundsのソースコードをApache 2.0ライセンスで公開しています。](https://github.com/zacky1972/reduction_bounds)
 
-学会にて発表する予定です。
+1月に学会にて発表する予定です(ただし学会都合で延期になる可能性は残っています)。そのため、発表前の今の時点では、すみませんが、これ以上のことは書けません。
 
 P.S. Elixir + Lean に取り組んでいる海外の人たちと交流を持ち始めました。
