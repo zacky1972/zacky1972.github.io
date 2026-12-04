@@ -9,6 +9,8 @@ excerpt: OSC 2026 Tokyo/Fallとデザインガイア2026SLDM研究会にて、AI
 
 OSC 2026 Tokyo/Fallとデザインガイア2026SLDM研究会にて、AI for Science (SPReAD 2026)の研究成果を発表しました。
 
+本研究は、AI for Science 萌芽的挑戦研究創出事業(SPReAD)JPMXP1726257598の助成を受けたものです。
+
 ![OSC 2026 Tokyo/Fallポスター資料](/assets/images/OSC2026TokyoFall_TOPPERS_AIforScience.1.jpeg)
 
 論文予稿は後日情報学広場で公開されます。
