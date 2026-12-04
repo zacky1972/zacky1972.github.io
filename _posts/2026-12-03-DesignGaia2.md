@@ -13,4 +13,4 @@ excerpt: デザインガイア2026SLDM研究会にて、Leanを用いて半導�
 
 ![デザインガイア2026ポスター資料](/assets/images/SLDM_PULSE_poster.jpg)
 
-[![デザインガイア2026スライド](/assets/images/SLDM_PULSE.001.png)](/assets/pdfs/SLMD_PULSE_slide.pdf)
+[![デザインガイア2026スライド](/assets/images/SLDM_PULSE.001.png)](/assets/pdfs/SLDM_PULSE_slide.pdf)
